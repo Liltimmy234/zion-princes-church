@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zion Princes Church</title>
+  <meta name="description" content="Zion Princes Church: worship, prayer and community. Join us every Sunday.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Nunito+Sans:wght@400;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== HEADER / NAVIGATION ===== -->
+<header class="site-header">
+  <a class="brand" href="#home">Zion Princes Church</a>
+  <button id="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#events">Events</a>
+    <a href="#contact">Contact</a>
+    <button id="theme-toggle" type="button">Dark mode</button>
+  </nav>
+</header>
+
+<main>
+<!-- PAGE 1: HOME -->
+<div class="page" id="page-home">
+<section id="home" class="hero">
+  <div class="rays" aria-hidden="true"></div>
+  <img class="crown" src="images/crown.svg" alt="A golden crown with a purple jewel">
+  <h1>Zion Princes Church</h1>
+  <p class="tagline">Come as you are. Grow in faith together.</p>
+  <div class="countdown" aria-live="polite">
+    <p>Next Sunday service starts in</p>
+    <div class="timer">
+      <div><b id="cd-d">0</b><span>days</span></div>
+      <div><b id="cd-h">0</b><span>hours</span></div>
+      <div><b id="cd-m">0</b><span>mins</span></div>
+      <div><b id="cd-s">0</b><span>secs</span></div>
+    </div>
+  </div>
+  <a class="btn" href="#events">See upcoming events</a>
+  <a class="btn ghost" href="#contact">Send a prayer request</a>
+</section>
+
+<section id="about" class="wrap split reveal">
+  <div class="card"><h3>Find us</h3><p>Accra, Ghana</p><p>Sundays, 9:00 AM</p><p>Bible study, Wednesdays 6:00 PM</p></div>
+  <div>
+    <h2>A family that worships together</h2>
+    <p>Zion Princes Church is a welcoming community where young and old meet to worship, learn and serve. Everyone is a child of the King, and everyone has a place here.</p>
+    <ul class="ticks">
+      <li>Warm, spirit-filled worship</li>
+      <li>Teaching rooted in the Bible</li>
+      <li>Care for our neighbourhood</li>
+    </ul>
+  </div>
+</section>
+
+<section class="wrap verse reveal">
+  <blockquote>
+    <p id="verse-text">Let us not give up meeting together, but encourage one another.</p>
+    <footer id="verse-ref">Hebrews 10:25</footer>
+  </blockquote>
+  <button class="btn" id="verse-btn" type="button">Show another verse</button>
+</section>
+</div>
+
+<!-- PAGE 2: SERVICES AND EVENTS -->
+<div class="page" id="page-services" hidden>
+<section id="services" class="band">
+  <div class="wrap">
+    <h2 class="center reveal">What we do each week</h2>
+    <div class="grid">
+      <article class="card reveal"><h3>Sunday worship</h3><p>Praise, a short message and open prayer. 9:00 AM in the main hall.</p></article>
+      <article class="card reveal"><h3>Bible study</h3><p>Small groups meet Wednesdays at 6:00 PM. Bring a question.</p></article>
+      <article class="card reveal"><h3>Choir practice</h3><p>Fridays at 5:30 PM. No audition, just show up and sing.</p></article>
+      <article class="card reveal"><h3>Outreach</h3><p>Monthly visits to the children's ward and community food drives.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="events" class="band">
+  <div class="wrap">
+    <h2 class="center reveal">Upcoming events</h2>
+    <div class="filters center" id="event-filters" role="group" aria-label="Filter events">
+      <button class="chip active" data-filter="all">All</button>
+      <button class="chip" data-filter="worship">Worship</button>
+      <button class="chip" data-filter="study">Study</button>
+      <button class="chip" data-filter="outreach">Outreach</button>
+    </div>
+    <ul class="events" id="events-list">
+      <li data-type="worship"><time datetime="2026-12-20"><b>20</b>Dec</time><div><h3>Carol service</h3><p>Candlelight carols, 6:00 PM, main hall.</p></div></li>
+      <li data-type="study"><time datetime="2026-12-23"><b>23</b>Dec</time><div><h3>Year-end Bible study</h3><p>Reflecting on 2026, 6:00 PM.</p></div></li>
+      <li data-type="outreach"><time datetime="2026-12-24"><b>24</b>Dec</time><div><h3>Christmas food drive</h3><p>Meet at the church gate, 10:00 AM.</p></div></li>
+      <li data-type="worship"><time datetime="2026-12-31"><b>31</b>Dec</time><div><h3>Watch night service</h3><p>Prayer and thanksgiving from 10:00 PM.</p></div></li>
+    </ul>
+  </div>
+</section>
+</div>
+
+<!-- PAGE 3: CONTACT -->
+<div class="page" id="page-contact" hidden>
+<section id="contact" class="wrap narrow reveal">
+  <h2>Get in touch</h2>
+  <p>Send a prayer request or ask a question. We reply within two days.</p>
+  <form id="contact-form" novalidate>
+    <label for="name">Full name</label>
+    <input id="name" name="name" type="text" autocomplete="name" required>
+    <p class="error" id="name-error" role="alert"></p>
+
+    <label for="email">Email address</label>
+    <input id="email" name="email" type="email" autocomplete="email" required>
+    <p class="error" id="email-error" role="alert"></p>
+
+    <label for="topic">Topic</label>
+    <select id="topic" name="topic">
+      <option>Prayer request</option><option>Join a group</option><option>General question</option>
+    </select>
+
+    <label for="message">Message</label>
+    <textarea id="message" name="message" rows="5" required></textarea>
+    <p class="error" id="message-error" role="alert"></p>
+
+    <button class="btn" type="submit">Send message</button>
+    <p id="form-status" role="status"></p>
+  </form>
+</section>
+</div>
+</main>
+
+
+<footer class="site-footer">
+  <div class="kente" aria-hidden="true"></div>
+  <p>Zion Princes Church. Sundays, 9:00 AM. All are welcome.</p>
+</footer>
+
+<button id="to-top" aria-label="Back to top" hidden>&uarr;</button>
+<script src="js/script.js"></script>
+</body>
+</html>
